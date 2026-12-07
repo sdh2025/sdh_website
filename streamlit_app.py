@@ -62,7 +62,7 @@ st.markdown("**TAYOME**, Stierstraße 1, 12159 Berlin Friedenau (www.tayome.de)"
 st.subheader("🌿 Termine - Singen in Friedenau ")
 termine = [
 "So 20.12. 2026       / 18:00h-19:30h",
-#"2 Plätze frei" ,
+"11 Plätze frei" ,
 "................",
 #"So 20. Dezember 2026           / 18:00h-19:30h ",
 #"So 20. Dezember 2026           / 18:00h-19:30h " 
