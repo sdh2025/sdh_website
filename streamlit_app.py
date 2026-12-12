@@ -66,7 +66,7 @@ termine = [
 "11 Plätze frei" ,
 "................",
 "So 31. Januar 2027           / 18:00h-19:30h ",
-#"So 20. Dezember 2026           / 18:00h-19:30h " 
+"So 07. März 2027          / 18:00h-19:30h " 
 ]
 
 for datum in termine:
