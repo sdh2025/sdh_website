@@ -65,7 +65,7 @@ termine = [
 "Lieder zum 4. Advent",
 "11 Plätze frei" ,
 "................",
-#"So 20. Dezember 2026           / 18:00h-19:30h ",
+"So 31. Januar 2027           / 18:00h-19:30h ",
 #"So 20. Dezember 2026           / 18:00h-19:30h " 
 ]
 
