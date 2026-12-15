@@ -63,7 +63,7 @@ st.subheader("🌿 Termine - Singen in Friedenau ")
 termine = [
 "So 20.12. 2026       / 18:00h-19:30h",
 "Lieder zum 4. Advent",
-"8 Plätze frei" ,
+"7 Plätze frei" ,
 "................",
 "So 31. Januar 2027           / 18:00h-19:30h ",
 "So 07. März 2027          / 18:00h-19:30h " 
